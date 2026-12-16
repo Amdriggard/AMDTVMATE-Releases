@@ -6,9 +6,10 @@ Choisissez votre appareil :
 - [Android TV et Google TV (box, téléviseur, Shield, Mi Box…)](#-android-tv-et-google-tv)
 - [Téléphone et tablette Android](#-téléphone-et-tablette-android)
 - [Ordinateur Windows](#-ordinateur-windows)
-- [Première connexion au compte AMDTVMATE](#-première-connexion-au-compte-amdtvmate) (tous les appareils)
+- [Mettre à jour AMDTVMATE](#-mettre-à-jour-amdtvmate)
+- [Première connexion : compte et abonnement](#-première-connexion--compte-et-abonnement) (tous les appareils)
 
-Vous avez déjà AMDTVMATE ? **Rien à installer** : la mise à jour vous est proposée à l'ouverture de l'app.
+Vous avez déjà AMDTVMATE ? Allez directement à [Mettre à jour AMDTVMATE](#-mettre-à-jour-amdtvmate).
 
 ---
 
@@ -37,7 +38,7 @@ L'app se trouve dans **Vos applis** (le carré de trois petits carrés sur l'acc
 
 > Sur Fire TV, l'icône d'AMDTVMATE s'affiche carrée, avec des bandes grises sur les côtés. C'est normal : Amazon fait ainsi pour toutes les applis installées hors de son Appstore.
 
-Ensuite : [première connexion au compte](#-première-connexion-au-compte-amdtvmate).
+Ensuite : [première connexion](#-première-connexion--compte-et-abonnement).
 
 ---
 
@@ -64,7 +65,7 @@ Si vous ne faites pas cette étape, la TV vous la proposera elle-même au moment
 
 AMDTVMATE apparaît dans la liste de vos applis.
 
-Ensuite : [première connexion au compte](#-première-connexion-au-compte-amdtvmate).
+Ensuite : [première connexion](#-première-connexion--compte-et-abonnement).
 
 ---
 
@@ -78,7 +79,7 @@ Ensuite : [première connexion au compte](#-première-connexion-au-compte-amdtvm
 4. Si Android dit que l'installation est bloquée : touchez **Paramètres**, activez **Autoriser cette source**, puis revenez en arrière.
 5. Touchez **Installer**, puis **Ouvrir**.
 
-Ensuite : [première connexion au compte](#-première-connexion-au-compte-amdtvmate).
+Ensuite : [première connexion](#-première-connexion--compte-et-abonnement).
 
 ---
 
@@ -89,18 +90,44 @@ Ensuite : [première connexion au compte](#-première-connexion-au-compte-amdtvm
 1. Téléchargez l'installeur **AMDTVMATE-Windows.exe** : https://github.com/Amdriggard/AMDTVMATE-Releases/releases/download/telechargement/AMDTVMATE-Windows.exe
 2. Ouvrez le fichier téléchargé (dans votre dossier **Téléchargements**).
 3. Windows affiche sans doute « Windows a protégé votre ordinateur » : c'est normal pour une appli hors du Microsoft Store. Cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**.
-4. Suivez les étapes : l'installeur parle la langue de votre Windows et **ne demande pas de droits administrateur**. Il propose une icône sur le Bureau. Si une ancienne version d'AMDTVMATE pour Windows est installée, il la remplace toute seule, en gardant vos profils et réglages.
+4. Suivez les étapes : l'installeur parle la langue de votre Windows et **ne demande pas de droits administrateur**. Il propose une icône sur le Bureau. Si une ancienne version d'AMDTVMATE pour Windows est installée, il la remplace tout seul. Vos profils et réglages sont conservés.
 5. À la fin, AMDTVMATE se lance. Ensuite, vous le retrouvez dans le menu Démarrer (et sur le Bureau si vous avez gardé l'icône).
 
 Pour désinstaller : **Paramètres Windows › Applications › AMDTVMATE**. Vos données restent dans le dossier « AMDTVMATE Data ».
 
-Ensuite : [première connexion au compte](#-première-connexion-au-compte-amdtvmate).
+Ensuite : [première connexion](#-première-connexion--compte-et-abonnement).
 
 ---
 
-## 🔑 Première connexion au compte AMDTVMATE
+## 🔄 Mettre à jour AMDTVMATE
 
-Au premier lancement, l'écran **« Votre compte AMDTVMATE »** s'affiche. Il n'apparaît qu'**une seule fois** par appareil : ensuite, l'app s'ouvre directement.
+**⚠️ Mettez à jour tous vos appareils.** Tant que l'un d'eux garde une ancienne version, une playlist supprimée puis remise peut encore disparaître. Attendez que tous vos appareils soient à jour avant de **renommer ou supprimer un profil**.
+
+1. Ouvrez AMDTVMATE : la mise à jour vous est proposée. Sinon, allez dans **Paramètres › À propos › Rechercher des mises à jour**. Sur téléphone et tablette, touchez votre **photo de profil**, puis **À propos › Rechercher des mises à jour**.
+2. Choisissez **Mettre à jour maintenant**. Sur Android, choisissez ensuite **Installer** quand l'appareil le demande ; sur Windows, l'installation se fait toute seule.
+3. Recommencez sur chacun de vos appareils : TV, box, téléphone, tablette, ordinateur.
+
+**Ne désinstallez pas l'app** : la nouvelle version se pose par-dessus l'ancienne. Vos profils, playlists, favoris et reprises sont conservés.
+
+**La mise à jour ne s'affiche pas, ou s'arrête ?** Installez-la à la main, toujours sans désinstaller : code **8108364** sur la TV, **aftv.news/2209897** sur le téléphone ou la tablette, l'installeur sur Windows.
+
+---
+
+## 🔑 Première connexion : compte et abonnement
+
+Au premier lancement, l'app sépare bien deux choses :
+
+| | Étape 1 : **Mon compte** | Étape 2 : **Mon abonnement** |
+|---|---|---|
+| **À quoi ça sert** | Retrouver vos profils, favoris, historique et reprises sur tous vos appareils | Afficher vos chaînes, films et séries |
+| **Ce qu'il faut taper** | Votre e-mail et un mot de passe **que vous choisissez** | L'identifiant et le mot de passe **fournis avec l'abonnement** |
+| **Attention** | Ce n'est pas votre abonnement | L'identifiant n'est **pas** un e-mail |
+
+Un doute ? Lisez **« Où trouver ces informations ? »** à l'écran.
+
+La connexion se fait **une seule fois** par appareil : ensuite, l'app s'ouvre directement.
+
+## Étape 1 : Mon compte
 
 ### Vous n'avez pas encore de compte
 1. Choisissez **Créer un compte**.
@@ -110,18 +137,32 @@ Au premier lancement, l'écran **« Votre compte AMDTVMATE »** s'affiche. Il n'
 Le compte est gratuit. Notez bien votre adresse e-mail et votre mot de passe : ils vous serviront sur vos autres appareils.
 
 ### Vous avez déjà un compte
-Deux façons de vous connecter :
+Deux façons de vous connecter sur TV et sur ordinateur. Sur téléphone et tablette, seule la seconde est proposée :
 
 - **Avec mon téléphone (le plus simple sur une TV)**
   1. Choisissez **Avec mon téléphone**. Un QR code s'affiche.
-  2. Scannez-le avec l'appareil photo de votre téléphone. Le téléphone doit être connecté **au même réseau Wi-Fi** que la TV.
+  2. Scannez-le avec l'appareil photo de votre téléphone. Le téléphone doit être connecté **au même réseau** que la TV ou l'ordinateur.
   3. Sur le téléphone, tapez votre adresse e-mail et votre mot de passe, puis envoyez.
-  4. Regardez la TV : elle se connecte toute seule.
-- **Se connecter** : tapez directement votre adresse e-mail et votre mot de passe avec la télécommande.
+  4. Regardez la TV ou l'ordinateur : la connexion se fait toute seule.
+- **Se connecter** : tapez directement votre adresse e-mail et votre mot de passe.
 
-Pendant quelques secondes, l'app affiche « Récupération de vos données… ». Vos profils, réglages, favoris et reprises reviennent.
+Pendant quelques secondes, l'app affiche « Récupération de vos données… ». Vos profils, playlists, réglages, favoris et reprises reviennent.
 
 Mot de passe oublié ? Choisissez **Se connecter**, tapez votre adresse e-mail, puis **Mot de passe oublié** : vous recevez un e-mail pour en choisir un nouveau.
+
+## Étape 2 : Mon abonnement
+
+1. Tapez l'**identifiant** et le **mot de passe** fournis avec votre abonnement AMDTVMATE.
+2. Validez. Le premier chargement des chaînes, films et séries peut prendre quelques minutes.
+
+Vos playlists sont déjà sur votre compte ? Elles reviennent avec lui : vous n'avez pas à les retaper.
+
+**L'app affiche « Votre liste ne fonctionne plus » ?** Elle donne aussi la raison :
+- **Identifiant ou mot de passe refusé** : choisissez **Entrer mon abonnement** et retapez-les.
+- **Abonnement expiré** : renouvelez-le, puis choisissez **Réessayer**.
+- **Le serveur ne répond pas** : vérifiez votre connexion Internet, puis choisissez **Réessayer**.
+
+**Continuer quand même** vous laisse entrer dans l'app en attendant.
 
 ---
 
