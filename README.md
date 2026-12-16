@@ -13,14 +13,14 @@
 
 <br>
 
-![TV](https://img.shields.io/badge/TV-1.2.0-7C3AED?style=for-the-badge&labelColor=11101A)
-![Mobile](https://img.shields.io/badge/MOBILE-1.2.2-7C3AED?style=for-the-badge&labelColor=11101A)
-![Windows](https://img.shields.io/badge/WINDOWS-1.2.0-7C3AED?style=for-the-badge&labelColor=11101A)
+![TV](https://img.shields.io/badge/TV-1.3.0-7C3AED?style=for-the-badge&labelColor=11101A)
+![Mobile](https://img.shields.io/badge/MOBILE-1.3.0-7C3AED?style=for-the-badge&labelColor=11101A)
+![Windows](https://img.shields.io/badge/WINDOWS-1.3.0-7C3AED?style=for-the-badge&labelColor=11101A)
 ![Compte](https://img.shields.io/badge/COMPTE-AMDTVMATE-242235?style=for-the-badge&labelColor=11101A)
 
 <br>
 
-[**Installer**](#-installer-en-une-minute) · [**Le compte AMDTVMATE**](#-le-compte-amdtvmate) · [**Nouveautés**](#-nouveautés-de-la-version-120) · [**Découvrir l'interface**](#-une-interface-qui-change-tout) · [**Versions**](#-versions-et-mises-à-jour)
+[**Installer**](#-installer-en-une-minute) · [**Le compte AMDTVMATE**](#-le-compte-amdtvmate) · [**Nouveautés**](#-nouveautés-de-la-version-130) · [**Découvrir l'interface**](#-une-interface-qui-change-tout) · [**Versions**](#-versions-et-mises-à-jour)
 
 </div>
 
@@ -60,7 +60,7 @@ AMDTVMATE réunit **TV en direct, guide TV, films, séries et sports** dans une 
 
 **Sur Windows :** téléchargez l'installeur ci-dessus, ouvrez-le et suivez les étapes. Pas besoin de droits administrateur.
 
-**Ensuite, partout :** connectez-vous à votre compte AMDTVMATE. Une seule fois par appareil.
+**Ensuite, partout :** connectez-vous à votre compte AMDTVMATE, puis entrez votre abonnement si l'app le demande. Une seule fois par appareil.
 
 <sub>Sur Fire TV, une appli installée hors de l'Amazon Appstore s'affiche avec une icône carrée entourée de bandes grises. C'est normal : Amazon le fait pour toutes ces applis.</sub>
 
@@ -75,37 +75,38 @@ AMDTVMATE réunit **TV en direct, guide TV, films, séries et sports** dans une 
 </div>
 
 - **Un compte gratuit**, demandé au premier lancement.
-- **Connexion par e-mail**, ou **en scannant un QR code** avec votre téléphone : quelques secondes, sans rien taper avec la télécommande.
+- **Connexion par e-mail**, ou, sur TV et ordinateur, **en scannant un QR code** avec votre téléphone : quelques secondes, sans rien taper avec la télécommande.
 - **Tout vous suit** sur vos appareils : profils, réglages, favoris, historique et reprises.
 - **Chaque profil garde son style** : thème, zoom et tailles de texte.
 - **Vous gardez la main** : la [politique de confidentialité](PRIVACY.md) se consulte dans l'app, et le compte se supprime depuis l'app.
 
 ---
 
-## ✨ Nouveautés de la version 1.2.0
+## ✨ Nouveautés de la version 1.3.0
+
+> ### ⚠️ Mettez à jour tous vos appareils
+> TV, box, téléphone, tablette et ordinateur : installez la dernière version sur **tous** les appareils reliés à votre compte AMDTVMATE.
+> Tant que l'un d'eux garde une ancienne version, une playlist supprimée puis remise peut encore disparaître. Attendez que tous vos appareils soient à jour avant de **renommer ou supprimer un profil**.
+
+**Continuer à regarder**
+- Commencez sur un appareil, reprenez au même endroit sur un autre.
+- Appui long sur un film ou une série (clic droit sur ordinateur) : marquer le film ou l'épisode comme vu, retirer, ajouter aux favoris ou à Ma liste.
+- Ma liste tient compte de toutes les versions d'un même titre.
 
 **Lecture**
-- Passer l'intro, le récap ou le générique : un bouton, ou un saut automatique au choix.
-- Les épisodes affichent leur propre image quand le fournisseur en donne une.
-- Direct et différé plus fiables au changement de chaîne.
-- L'app reste fluide pendant un enregistrement.
+- Écran protégé en pause : l'image s'assombrit après 2 minutes, puis devient noire après 5. Les deux délais se règlent.
+- Bouton « Passer l'intro » bien visible, et boutons du lecteur qui ne se décalent plus.
+- Sur TV, téléphone et tablette : une vidéo trop lourde pour l'appareil ? L'app essaie une autre version du film ou de l'épisode, s'il y en a une.
+- Sur téléphone et tablette : après avoir éteint puis rallumé l'écran pendant un film, l'image revient au même endroit.
 
-**Recherche et catalogues**
-- Recherche sans accents, plus rapide.
-- Les sagas (Fast & Furious, Harry Potter…) en tête de recherche et sur la fiche de chaque film, dans l'ordre de sortie.
-- Catalogues Films et Séries bien plus rapides avec plusieurs playlists.
-- Les flux d'une même chaîne sont regroupés.
-- Recherches récentes propres à chaque profil.
+**Sports**
+- Les chaînes d'un même match regroupées, et le même score partout dans l'app. « Regarder en direct » n'apparaît plus sur un match terminé.
 
-**Télécommande**
-- Deux raccourcis à attribuer : favori, et enregistrer ou télécharger ce qui est en lecture.
+**Connexion**
+- Deux étapes bien séparées : **Mon compte**, puis **Mon abonnement**, avec une aide « Où trouver ces informations ? ».
 
-**Apparence**
-- « Qui regarde ? » aux couleurs de chaque profil.
-- Fenêtres qui ne sautent plus quand le clavier s'ouvre.
-- Un œil pour afficher le mot de passe pendant la saisie.
-
-<sub>La synchronisation locale entre appareils des versions précédentes est remplacée par le compte AMDTVMATE.</sub>
+**Fluidité**
+- Menus, listes de chaînes et films plus fluides, surtout sur les box modestes.
 
 ---
 
@@ -200,19 +201,19 @@ AMDTVMATE réunit **TV en direct, guide TV, films, séries et sports** dans une 
 
 ## 🚀 Versions et mises à jour
 
-Vous avez déjà l'app ? **Rien à faire** : la mise à jour vous est proposée à l'ouverture.
+Vous avez déjà l'app ? La mise à jour vous est proposée à l'ouverture : acceptez-la sur **chacun** de vos appareils, **sans désinstaller** l'app. Vos profils, playlists, favoris et reprises sont conservés.
 
-Chaque appareil a ses propres versions :
+La même app fonctionne sur TV, téléphone et tablette. Windows a la sienne :
 
 | Appareil | Version actuelle | Téléchargement |
 |---|---|---|
-| 📺 TV | 1.2.0 | [Notes et fichiers](https://github.com/Amdriggard/AMDTVMATE-Releases/releases/tag/v1.2.0) |
-| 📱 Téléphone et tablette | 1.2.2 | [Notes et fichiers](https://github.com/Amdriggard/AMDTVMATE-Releases/releases/tag/mobile-v1.2.2) |
-| 💻 Windows | 1.2.0 | [Notes et fichiers](https://github.com/Amdriggard/AMDTVMATE-Releases/releases/tag/windows-v1.2.0) |
+| 📺 TV | 1.3.0 | [Notes et fichiers](https://github.com/Amdriggard/AMDTVMATE-Releases/releases/tag/v1.3.0) |
+| 📱 Téléphone et tablette | 1.3.0 | [Notes et fichiers](https://github.com/Amdriggard/AMDTVMATE-Releases/releases/tag/mobile-v1.3.0) |
+| 💻 Windows | 1.3.0 | [Notes et fichiers](https://github.com/Amdriggard/AMDTVMATE-Releases/releases/tag/windows-v1.3.0) |
 
 **Téléphone ou tablette en préversion 1.2.1 :** installez une fois la nouvelle version à la main (code Downloader ci-dessus). Les mises à jour suivantes arriveront toutes seules.
 
-**Boîtier encore en 1.0.1 sous Android 9 (par exemple Mi Box S) :** si la mise à jour s'arrête sur « La mise à jour n'a pas été téléchargée entièrement », installez une fois la version TV à la main avec Downloader. Vos données sont conservées.
+**Boîtier encore en 1.0.1 sous Android 9 (par exemple Mi Box S) :** si la mise à jour s'arrête sur « La mise à jour n'a pas été téléchargée entièrement », installez une fois la version TV à la main avec Downloader, par-dessus l'ancienne. Vos données sont conservées. Au premier lancement, l'app s'ouvre sur **Mon compte** : c'est normal, créez un compte gratuit ou connectez-vous pour continuer.
 
 [![Toutes les versions](https://img.shields.io/badge/TOUTES_LES_VERSIONS-GITHUB-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Amdriggard/AMDTVMATE-Releases/releases)
 
