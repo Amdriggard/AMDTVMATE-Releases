@@ -96,6 +96,12 @@ Oui, par un code PIN. On peut aussi verrouiller certaines catégories et protég
 **Comment mettre à jour l'app ?**
 La mise à jour est proposée à l'ouverture de l'app. Vous pouvez aussi la chercher dans **Paramètres › À propos › Rechercher des mises à jour** (téléphone et tablette : **photo de profil › À propos**). Faites-le sur **chacun** de vos appareils.
 
+**Android me demande d'autoriser AMDTVMATE à installer des applications.**
+C'est normal. Acceptez, revenez dans l'app et touchez de nouveau **Mettre à jour maintenant**.
+
+**L'app affiche « Impossible de télécharger la mise à jour ».**
+Touchez **Réessayer**, plusieurs fois si besoin. Si ça ne suffit pas, installez la nouvelle version à la main, **sans désinstaller** l'ancienne : code Downloader **8108364** sur TV et box, **2209897** sur téléphone et tablette. Sur ordinateur, téléchargez l'installeur depuis la page d'accueil.
+
 **Faut-il désinstaller l'ancienne version ?**
 Non, surtout pas : la nouvelle se pose par-dessus. Vos profils, playlists, favoris et reprises sont conservés.
 
